@@ -1,5 +1,5 @@
-# Test Repository 1
-## Introduction
+=Test Repository 1=
+==Introduction==
 This repository is a test to see how github works. I'm currently testing the wiki thing.
 
      program hello
