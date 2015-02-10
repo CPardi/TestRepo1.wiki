@@ -1,0 +1,3 @@
+=Detailed Information=
+==Second page==
+This is a second page for more detailed information.
